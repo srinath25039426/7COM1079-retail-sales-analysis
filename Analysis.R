@@ -10,3 +10,8 @@ cat("Missing values:", sum(is.na(sales)), "\n")
 cat("Duplicate rows:", sum(duplicated(sales)), "\n")
 cat("Unique customers:", n_distinct(sales$`Customer ID`), "\n")
 
+# Independent variable: Gender (nominal: Female / Male)
+# Dependent variable:   Total Amount (continuous) = Quantity x Price per Unit
+sales <- sales %>%
+  mutate(Gender = factor(Gender, levels = c("Female", "Male")))
+str(sales)
