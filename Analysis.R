@@ -15,3 +15,16 @@ cat("Unique customers:", n_distinct(sales$`Customer ID`), "\n")
 sales <- sales %>%
   mutate(Gender = factor(Gender, levels = c("Female", "Male")))
 str(sales)
+
+# Descriptive statistics
+desc <- sales %>%
+  group_by(Gender) %>%
+  summarise(
+    n      = n(),
+    mean   = mean(`Total Amount`),
+    sd     = sd(`Total Amount`),
+    median = median(`Total Amount`),
+    min    = min(`Total Amount`),
+    max    = max(`Total Amount`)
+  )
+print(desc)
