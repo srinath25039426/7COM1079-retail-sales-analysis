@@ -28,3 +28,4 @@ desc <- sales %>%
     max    = max(`Total Amount`)
   )
 print(desc)
+
