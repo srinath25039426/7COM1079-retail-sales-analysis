@@ -37,3 +37,6 @@ p_hist <- ggplot(sales, aes(x = `Total Amount`, fill = Gender)) +
        y = "Number of transactions") +
   theme_minimal()
 p_hist
+
+ggsave("fig1_boxplot.png", p_box, width = 7, height = 5, dpi = 300)
+ggsave("fig2_histogram.png", p_hist, width = 7, height = 5, dpi = 300)
