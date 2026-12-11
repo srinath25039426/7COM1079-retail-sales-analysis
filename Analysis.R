@@ -29,3 +29,11 @@ desc <- sales %>%
   )
 print(desc)
 
+p_hist <- ggplot(sales, aes(x = `Total Amount`, fill = Gender)) +
+  geom_histogram(binwidth = 100, colour = "white") +
+  facet_wrap(~Gender) +
+  labs(title = "Distribution of transaction values by gender",
+       x = "Total amount per transaction (currency units)",
+       y = "Number of transactions") +
+  theme_minimal()
+p_hist
