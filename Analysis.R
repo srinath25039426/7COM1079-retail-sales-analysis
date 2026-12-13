@@ -29,6 +29,16 @@ desc <- sales %>%
   )
 print(desc)
 
+p_box <- ggplot(sales, aes(x = Gender, y = `Total Amount`, fill = Gender)) +
+  geom_boxplot(alpha = 0.7) +
+  stat_summary(fun = mean, geom = "point", shape = 23, size = 3, fill = "white") +
+  labs(title = "Transaction value by customer gender",
+       subtitle = "Diamond marks the group mean",
+       x = "Customer gender",
+       y = "Total amount per transaction (currency units)") +
+  theme_minimal()
+p_box
+
 p_hist <- ggplot(sales, aes(x = `Total Amount`, fill = Gender)) +
   geom_histogram(binwidth = 100, colour = "white") +
   facet_wrap(~Gender) +
