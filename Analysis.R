@@ -63,3 +63,7 @@ print(shapiro.test(sales$`Total Amount`[sales$Gender == "Male"]))
 # H1: there is a difference between the two groups
 cat("\nWilcoxon rank-sum test:\n")
 print(wilcox.test(`Total Amount` ~ Gender, data = sales))
+
+# Robustness check: Welch two-sample t-test on the group means
+cat("\nWelch two-sample t-test (robustness check):\n")
+print(t.test(`Total Amount` ~ Gender, data = sales))
