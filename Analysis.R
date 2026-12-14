@@ -50,3 +50,10 @@ p_hist
 
 ggsave("fig1_boxplot.png", p_box, width = 7, height = 5, dpi = 300)
 ggsave("fig2_histogram.png", p_hist, width = 7, height = 5, dpi = 300)
+
+# ---- 4. Statistical tests ----
+# Check normality in each group (H0: data are normally distributed)
+cat("\nShapiro-Wilk test, Female:\n")
+print(shapiro.test(sales$`Total Amount`[sales$Gender == "Female"]))
+cat("\nShapiro-Wilk test, Male:\n")
+print(shapiro.test(sales$`Total Amount`[sales$Gender == "Male"]))
