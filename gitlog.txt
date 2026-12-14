@@ -1,0 +1,22 @@
+53233cb | ak25agj | 2026-12-14 | Add visualisation and analysis demo slides
+2164f94 | ak25agj | 2026-12-14 | Add RQ presentation slides
+f923c2e | ak25agj | 2026-12-14 | Add README with project overview and how to run the scripts
+8330c60 | Satish-Mandalapu | 2026-12-14 | Insert figures and update table of contents
+f93758b | Satish-Mandalapu | 2026-12-14 | Add analysis and conclusions sections
+f7bcbdf | Satish-Mandalapu | 2026-12-14 | Add background research and references
+18d802a | Satish-Mandalapu | 2026-12-14 | Add introduction, research question and hypotheses
+8e29cdd | sruthiraj-2503 | 2026-12-14 | Add Rscript.log with test output
+287a8b1 | sruthiraj-2503 | 2026-12-14 | Add Welch t-test as robustness check
+9e8edb5 | sruthiraj-2503 | 2026-12-14 | Add Wilcoxon rank-sum test
+9134905 | sruthiraj-2503 | 2026-12-14 | Add Shapiro-Wilk normality tests for both groups
+32392bb | srinath25039426 | 2026-12-14 | Update comments
+7802419 | saipujitha1 | 2026-12-13 | Add boxplot and histogram output visualisations
+a4dcaff | saipujitha1 | 2026-12-13 | Add visualizations for transaction values by gender
+44ae6ad | saipujitha1 | 2026-12-11 | Save figures as PNG with ggsave
+4362968 | saipujitha1 | 2026-12-11 | Add histogram by gender
+440d03d | saipujitha1 | 2026-12-11 | Add boxplot of Total Amount by gender
+dbbfca4 | srinath25039426 | 2026-12-10 | Add descriptive statistics by gender
+7134a7d | srinath25039426 | 2026-12-10 | Convert Gender to factor and document variables
+59c9486 | srinath25039426 | 2026-12-10 | Load dataset and check missing values and duplicates
+cfe0b79 | srinath25039426 | 2026-12-10 | Add retail sales dataset
+5116187 | srinath25039426 | 2026-12-10 | Add R project and gitignore
