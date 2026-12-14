@@ -1,0 +1,58 @@
+Rows: 1000 
+Missing values: 0 
+Duplicate rows: 0 
+Unique customers: 1000 
+tibble [1,000 × 9] (S3: tbl_df/tbl/data.frame)
+ $ Transaction ID  : num [1:1000] 1 2 3 4 5 6 7 8 9 10 ...
+ $ Date            : chr [1:1000] "11/24/2023" "2/27/2023" "1/13/2023" "5/21/2023" ...
+ $ Customer ID     : chr [1:1000] "CUST001" "CUST002" "CUST003" "CUST004" ...
+ $ Gender          : Factor w/ 2 levels "Female","Male": 2 1 2 2 2 1 2 2 2 1 ...
+ $ Age             : num [1:1000] 34 26 50 37 30 45 46 30 63 52 ...
+ $ Product Category: chr [1:1000] "Beauty" "Clothing" "Electronics" "Clothing" ...
+ $ Quantity        : num [1:1000] 3 2 1 1 2 1 2 4 2 4 ...
+ $ Price per Unit  : num [1:1000] 50 500 30 500 50 30 25 25 300 50 ...
+ $ Total Amount    : num [1:1000] 150 1000 30 500 100 30 50 100 600 200 ...
+# A tibble: 2 × 7
+  Gender     n  mean    sd median   min   max
+  <fct>  <int> <dbl> <dbl>  <dbl> <dbl> <dbl>
+1 Female   510  457.  554.    150    25  2000
+2 Male     490  455.  566.    120    25  2000
+
+Shapiro-Wilk test, Female:
+
+	Shapiro-Wilk normality test
+
+data:  sales$`Total Amount`[sales$Gender == "Female"]
+W = 0.75424, p-value < 2.2e-16
+
+
+Shapiro-Wilk test, Male:
+
+	Shapiro-Wilk normality test
+
+data:  sales$`Total Amount`[sales$Gender == "Male"]
+W = 0.74293, p-value < 2.2e-16
+
+
+Wilcoxon rank-sum test:
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  Total Amount by Gender
+W = 126264, p-value = 0.7731
+alternative hypothesis: true location shift is not equal to 0
+
+
+Welch two-sample t-test (robustness check):
+
+	Welch Two Sample t-test
+
+data:  Total Amount by Gender
+t = 0.0316, df = 994.22, p-value = 0.9748
+alternative hypothesis: true difference in means between group Female and group Male is not equal to 0
+95 percent confidence interval:
+ -68.45975  70.70065
+sample estimates:
+mean in group Female   mean in group Male 
+            456.5490             455.4286 
+
