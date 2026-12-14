@@ -57,3 +57,9 @@ cat("\nShapiro-Wilk test, Female:\n")
 print(shapiro.test(sales$`Total Amount`[sales$Gender == "Female"]))
 cat("\nShapiro-Wilk test, Male:\n")
 print(shapiro.test(sales$`Total Amount`[sales$Gender == "Male"]))
+
+# Normality is rejected, so the main test is the Wilcoxon rank-sum test
+# H0: no difference in Total Amount between female and male customers
+# H1: there is a difference between the two groups
+cat("\nWilcoxon rank-sum test:\n")
+print(wilcox.test(`Total Amount` ~ Gender, data = sales))
