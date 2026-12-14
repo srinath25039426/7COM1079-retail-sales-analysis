@@ -3,7 +3,7 @@
 #     between female and male customers?
 library(tidyverse)
 
-# ---- 1. Load and check the data (Srinath) ----
+# ---- 1. Load and check the data ----
 sales <- read_csv("retail_sales_dataset.csv", show_col_types = FALSE)
 cat("Rows:", nrow(sales), "\n")
 cat("Missing values:", sum(is.na(sales)), "\n")
